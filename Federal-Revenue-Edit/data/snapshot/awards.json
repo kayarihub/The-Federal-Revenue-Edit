@@ -1,0 +1,42 @@
+{
+  "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+  "request": {
+    "filters": {
+      "award_type_codes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "time_period": [
+        {
+          "start_date": "2025-10-01",
+          "end_date": "2026-09-30"
+        }
+      ],
+      "naics_codes": {
+        "require": [
+          "541511",
+          "541512",
+          "541519"
+        ]
+      }
+    },
+    "fields": [
+      "Award ID",
+      "Recipient Name",
+      "Award Amount",
+      "Awarding Agency",
+      "Start Date",
+      "End Date"
+    ],
+    "page": 1,
+    "limit": 100,
+    "sort": "Award Amount",
+    "order": "desc",
+    "subawards": false
+  },
+  "retrieved_utc": "2026-12-30T12:56:25.330781+00:00",
+  "record_count": 100,
+  "scope": "Top returned prime contract awards by cumulative award amount; not period obligations or representative sample."
+}

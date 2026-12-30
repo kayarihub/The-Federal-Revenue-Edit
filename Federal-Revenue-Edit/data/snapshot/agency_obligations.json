@@ -1,0 +1,33 @@
+{
+  "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_category/awarding_agency/",
+  "request": {
+    "filters": {
+      "award_type_codes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "time_period": [
+        {
+          "start_date": "2025-10-01",
+          "end_date": "2026-09-30"
+        }
+      ],
+      "naics_codes": {
+        "require": [
+          "541511",
+          "541512",
+          "541519"
+        ]
+      }
+    },
+    "limit": 100,
+    "page": 1,
+    "spending_level": "transactions"
+  },
+  "retrieved_utc": "2026-12-30T12:58:57.128630+00:00",
+  "record_count": 66,
+  "has_next": false,
+  "scope": "Transaction-level net obligations grouped by awarding agency for selected dates and NAICS; not outlays."
+}

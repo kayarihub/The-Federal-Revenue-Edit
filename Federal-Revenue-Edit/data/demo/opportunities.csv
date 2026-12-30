@@ -1,0 +1,49 @@
+notice_id,title,agency,naics,notice_type,posted_date,due_date,url,stage,estimated_value,expected_award_date,capability,past_performance,customer_fit,competitive_position,delivery_readiness,eligibility,mandatory_requirements,capacity_confirmed,source,assumption_source
+DEMO-O-001,Enterprise reporting – workstream 1,Department of Defense,541512,Solicitation,2026-09-12,2027-01-26,,Qualified,9700000,2027-03-27,3,2,4,5,2,fail,pass,pass,SIMULATED,SIMULATED
+DEMO-O-002,Application sustainment – workstream 2,Department of Veterans Affairs,541512,Solicitation,2026-11-21,2027-01-11,,Submitted,600000,2027-05-27,3,2,5,3,3,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-003,Application sustainment – workstream 3,General Services Administration,541519,Solicitation,2026-11-14,2027-02-01,,Capture,8100000,2027-06-21,4,5,5,2,5,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-004,Cloud modernization – workstream 4,General Services Administration,541511,Solicitation,2026-09-26,2027-02-05,,Capture,4000000,2027-02-16,4,5,4,3,3,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-005,Enterprise reporting – workstream 5,Department of Health and Human Services,541512,Solicitation,2026-11-27,2027-02-23,,Proposal,12800000,2027-10-17,5,3,4,3,3,pass,pass,fail,SIMULATED,SIMULATED
+DEMO-O-006,Cloud modernization – workstream 6,General Services Administration,541511,Solicitation,2026-09-13,2027-03-07,,Submitted,2200000,2027-03-04,2,5,3,3,2,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-007,Cyber compliance support – workstream 7,Department of Health and Human Services,541519,Solicitation,2026-10-12,2026-12-22,,Capture,12600000,2027-10-15,2,2,5,2,2,pass,pass,unknown,SIMULATED,SIMULATED
+DEMO-O-008,Enterprise reporting – workstream 8,Department of Health and Human Services,541512,Solicitation,2026-09-17,2027-02-17,,Discovered,4800000,2027-04-03,2,3,3,3,4,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-009,Application sustainment – workstream 9,Department of Energy,541519,Solicitation,2026-11-28,2027-04-16,,Capture,6000000,2027-07-11,2,2,2,5,5,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-010,Application sustainment – workstream 10,Department of Energy,541519,Solicitation,2026-09-20,2026-12-25,,Qualified,8700000,2027-11-24,2,2,3,3,5,pass,fail,pass,SIMULATED,SIMULATED
+DEMO-O-011,Cyber compliance support – workstream 11,General Services Administration,541519,Solicitation,2026-12-25,2027-04-09,,Capture,4800000,2027-07-19,2,3,3,5,2,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-012,Cyber compliance support – workstream 12,Department of Homeland Security,541512,Solicitation,2026-09-24,2027-03-11,,Proposal,3800000,2027-03-20,4,2,2,5,3,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-013,Analytics support – workstream 13,Department of Defense,541519,Solicitation,2026-11-25,2027-02-03,,Submitted,11800000,2027-10-17,3,4,5,5,3,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-014,Data platform integration – workstream 14,Department of Health and Human Services,541511,Solicitation,2026-12-19,2027-01-21,,Submitted,7100000,2027-04-27,5,3,5,4,4,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-015,Analytics support – workstream 15,Department of Defense,541511,Solicitation,2026-12-18,2027-03-22,,Capture,5000000,2027-09-16,5,5,2,2,2,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-016,Application sustainment – workstream 16,Department of Defense,541512,Solicitation,2026-11-07,2027-04-04,,Capture,10200000,2027-03-23,3,3,5,3,3,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-017,Analytics support – workstream 17,Department of Energy,541512,Solicitation,2026-10-29,2027-02-08,,Qualified,2200000,2027-08-11,4,3,5,3,5,pass,pass,unknown,SIMULATED,SIMULATED
+DEMO-O-018,Cyber compliance support – workstream 18,Department of Energy,541512,Solicitation,2026-11-03,2027-04-01,,Capture,8800000,2027-09-16,3,4,4,3,5,pass,unknown,unknown,SIMULATED,SIMULATED
+DEMO-O-019,Enterprise reporting – workstream 19,Department of Health and Human Services,541512,Solicitation,2026-10-17,2027-03-19,,Capture,6500000,2027-07-24,5,4,5,4,2,unknown,pass,unknown,SIMULATED,SIMULATED
+DEMO-O-020,Cyber compliance support – workstream 20,Department of Defense,541519,Solicitation,2026-10-31,2027-03-12,,Qualified,5600000,2027-09-20,4,2,5,5,3,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-021,Application sustainment – workstream 21,Department of Defense,541512,Solicitation,2026-10-14,2027-03-26,,Proposal,12500000,2027-09-01,5,2,4,2,2,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-022,Cyber compliance support – workstream 22,Department of Health and Human Services,541519,Solicitation,2026-10-08,2026-12-20,,Submitted,10500000,2027-07-27,5,2,2,2,4,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-023,Application sustainment – workstream 23,Department of Homeland Security,541512,Solicitation,2026-10-31,2027-01-12,,Submitted,13100000,2027-04-26,4,2,5,2,4,pass,unknown,pass,SIMULATED,SIMULATED
+DEMO-O-024,Analytics support – workstream 24,Department of Homeland Security,541512,Solicitation,2026-09-20,2027-01-28,,Qualified,5500000,2027-11-01,5,4,5,2,5,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-025,Enterprise reporting – workstream 25,Department of Defense,541511,Solicitation,2026-09-12,2027-03-28,,Discovered,9000000,2027-04-04,3,3,3,3,4,pass,unknown,pass,SIMULATED,SIMULATED
+DEMO-O-026,Data platform integration – workstream 26,Department of Veterans Affairs,541519,Solicitation,2026-10-06,2027-03-05,,Proposal,11300000,2027-08-29,2,3,5,5,5,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-027,Cloud modernization – workstream 27,General Services Administration,541511,Solicitation,2026-11-13,2027-02-26,,Discovered,8600000,2027-05-19,5,2,4,5,4,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-028,Application sustainment – workstream 28,General Services Administration,541511,Solicitation,2026-09-16,2027-01-29,,Capture,7900000,2027-03-23,3,4,2,3,4,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-029,Cyber compliance support – workstream 29,Department of Veterans Affairs,541519,Solicitation,2026-11-10,2027-02-06,,Proposal,11100000,2027-05-14,5,3,3,5,4,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-030,Analytics support – workstream 30,Department of Defense,541512,Solicitation,2026-12-12,2027-04-04,,Discovered,5200000,2027-08-23,5,5,5,5,5,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-031,Cloud modernization – workstream 31,Department of Homeland Security,541511,Solicitation,2026-10-22,2027-01-21,,Qualified,7600000,2027-05-05,5,5,2,2,4,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-032,Enterprise reporting – workstream 32,Department of Energy,541519,Solicitation,2026-12-02,2027-03-22,,Discovered,11100000,2027-04-01,3,4,2,5,4,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-033,Data platform integration – workstream 33,Department of Veterans Affairs,541519,Solicitation,2026-10-15,2027-03-24,,Discovered,9200000,2027-09-15,3,3,3,3,2,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-034,Enterprise reporting – workstream 34,Department of Homeland Security,541512,Solicitation,2026-10-17,2027-01-25,,Qualified,7100000,2027-10-29,2,3,5,2,4,fail,pass,pass,SIMULATED,SIMULATED
+DEMO-O-035,Enterprise reporting – workstream 35,Department of Homeland Security,541511,Solicitation,2026-09-23,2027-01-02,,Qualified,10300000,2027-10-16,3,4,5,5,5,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-036,Enterprise reporting – workstream 36,Department of Homeland Security,541519,Solicitation,2026-11-12,2027-02-18,,Proposal,11900000,2027-10-15,4,2,2,5,4,fail,pass,pass,SIMULATED,SIMULATED
+DEMO-O-037,Data platform integration – workstream 37,Department of Energy,541512,Solicitation,2026-11-18,2027-03-30,,Proposal,7500000,2027-07-30,3,5,4,2,2,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-038,Data platform integration – workstream 38,Department of Energy,541512,Solicitation,2026-12-29,2027-04-12,,Discovered,11200000,2027-05-22,3,4,3,4,2,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-039,Application sustainment – workstream 39,Department of Health and Human Services,541512,Solicitation,2026-09-28,2026-12-21,,Qualified,6200000,2027-09-15,2,2,2,3,5,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-040,Cloud modernization – workstream 40,Department of Health and Human Services,541512,Solicitation,2026-09-16,2026-12-16,,Proposal,3300000,2027-09-12,3,5,2,3,5,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-041,Analytics support – workstream 41,Department of Veterans Affairs,541512,Solicitation,2026-09-21,2027-04-06,,Capture,3700000,2027-04-22,2,2,3,5,4,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-042,Enterprise reporting – workstream 42,Department of Energy,541511,Solicitation,2026-12-18,2027-03-03,,Proposal,2800000,2027-04-20,2,5,4,5,4,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-043,Cyber compliance support – workstream 43,General Services Administration,541519,Solicitation,2026-10-13,2027-02-23,,Qualified,7500000,2027-02-21,4,3,3,5,4,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-044,Application sustainment – workstream 44,Department of Defense,541511,Solicitation,2026-10-27,2027-02-16,,Qualified,2100000,2027-11-05,2,4,4,3,5,fail,pass,pass,SIMULATED,SIMULATED
+DEMO-O-045,Application sustainment – workstream 45,Department of Defense,541511,Solicitation,2026-10-15,2027-03-22,,Qualified,2000000,2027-02-15,4,3,2,2,5,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-046,Enterprise reporting – workstream 46,Department of Energy,541511,Solicitation,2026-10-09,2027-02-07,,Proposal,14000000,2027-11-10,3,4,2,4,2,pass,pass,pass,SIMULATED,SIMULATED
+DEMO-O-047,Application sustainment – workstream 47,General Services Administration,541519,Solicitation,2026-09-23,2027-01-25,,Submitted,1900000,2027-07-16,5,3,2,3,2,unknown,pass,pass,SIMULATED,SIMULATED
+DEMO-O-048,Enterprise reporting – workstream 48,Department of Health and Human Services,541519,Solicitation,2026-09-26,2027-01-23,,Discovered,4700000,2027-04-10,2,3,2,3,5,unknown,pass,pass,SIMULATED,SIMULATED
