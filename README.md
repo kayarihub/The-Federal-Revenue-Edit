@@ -11,6 +11,8 @@
 ![Public Data](https://img.shields.io/badge/USAspending-Public%20Data-976681?style=flat-square)
 ![Pipeline](https://img.shields.io/badge/Capture%20Pipeline-Simulated-E7C9D8?style=flat-square)
 
+[![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Launch%20Streamlit-9B426A?style=for-the-badge&logo=streamlit&logoColor=white)](https://the-federal-revenue-edit-f93njkh9be8mgrttbdsufo.streamlit.app/)
+
 **Commercial Strategy · Business-to-Government Marketing · Revenue Operations**
 
 </div>
@@ -167,7 +169,9 @@ In PowerShell, set `$env:SAM_API_KEY` in your private terminal. Use a recent pos
 1. Open [this GitHub repository](https://github.com/kayarihub/The-Federal-Revenue-Edit). The application files and deployment configuration are at the repository root.
 2. Visit [share.streamlit.io](https://share.streamlit.io/), connect `kayarihub/The-Federal-Revenue-Edit`, select branch `main`, and choose `app.py` as the main file path.
 3. Deploy using the bundled `requirements.txt`. No secrets are required for the public snapshot and simulated pipeline.
-4. After the application launches, add its verified public URL and a screenshot to this README. Use only public or demo data in a public deployment.
+4. The [live dashboard](https://the-federal-revenue-edit-f93njkh9be8mgrttbdsufo.streamlit.app/) is deployed. Use only public or demo data in a public deployment.
+
+The original nested deployment path `Federal-Revenue-Edit/app.py` remains supported by a compatibility entry point; new deployments should use `app.py`.
 
 ### Tests
 
